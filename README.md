@@ -50,6 +50,7 @@ More case studies and notes from the job: [purujit.com/work](https://purujit.com
 #### 2. [Kundli Engine — Astrology API & MCP Server](https://kundli-engine-eight.vercel.app)
 *An astrology calculation engine in TypeScript, accurate to within 39 arcseconds of Swiss Ephemeris across 150 years of charts.*
 - **Key Architecture:** calculation core served as a REST API with API keys and as an MCP server with 30 tools for AI agents.
+- **Works in ChatGPT, Muse and Claude:** one hosted MCP server (Streamable HTTP, API-key auth) that plugs into ChatGPT and Muse as a custom connector, and into Claude Desktop and Claude Code. Every tool is marked read-only, because none of them can change anything.
 - **Quality:** 526 Jest tests, run on every pull request, including a benchmark against Swiss Ephemeris.
 - **Hallucination control:** the model explains but never calculates; each tool returns one small block of the chart (146 KB → 3–8 KB), and unimplemented parts say "unavailable" instead of guessing.
 - **Stack:** TypeScript, Node.js, MCP, Vercel · [Live](https://kundli-engine-eight.vercel.app) · [Case study](https://purujit.com/work/kundli-mcp-hallucination-control/)
@@ -94,7 +95,7 @@ More case studies and notes from the job: [purujit.com/work](https://purujit.com
 
 **Cloud & DevOps**<br>
 <img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,vercel,supabase" alt="AWS, Docker, Terraform, GitHub Actions, Vercel, Supabase" /><br>
-<sub>AWS: ECS, EC2, S3, IAM</sub>
+<sub>AWS: Lambda, API Gateway, DynamoDB, ECS, EC2, S3, IAM, CDK</sub>
 
 **Frontend & Mobile**<br>
 <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" alt="React, Next.js, Redux, Tailwind CSS" />
